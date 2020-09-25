@@ -35,10 +35,13 @@ More Use cases:
 
 Для любого приложения хочется иметь некий [Application Header](https://github.com/anticrm/platform/issues/125)
 
-Applications Look and Feel:
+Приложения в работе:
 
 * [Активность](https://github.com/anticrm/platform/issues/126) - Приложение показывает все изменения произошедшие в данном пространстве в хронологическом порядке
-* Чат
-* Страницы
-* Задачи
+* [Чат](https://github.com/anticrm/platform/issues/127)
+* [Страницы](https://github.com/anticrm/platform/issues/129)
+* [Задачи](https://github.com/anticrm/platform/issues/130)
 
+Элементы приложений:
+
+* [Создание нового объекта](https://github.com/anticrm/platform/issues/131) 
